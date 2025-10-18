@@ -35,6 +35,7 @@ when client type "mode", server will interpret that client wants to connect to a
 ![all2](/screenshots/image-5.png) yeah it successed
 
 when client wants to exist the chat, they type "bye"
+
 ![client3](/screenshots/image-6.png)
 
 others including server will receive a nofification
